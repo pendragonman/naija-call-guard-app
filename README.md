@@ -2,7 +2,7 @@
 
 A call blocker built for Nigerians. It stops spam calls from number ranges you choose, starting with **020**, however the number shows up: `020…`, `23420…` or `+23420…`.
 
-**[Download the latest version](https://github.com/pendragonman/naija-call-guard-app/releases/latest/download/naija-call-guard.apk)**
+**[Download the latest version](https://github.com/pendragonman/naija-call-guard-app/raw/main/naija-call-guard.apk)**
 
 This repo only holds the downloads. It's an early version, so please expect some rough edges.
 
